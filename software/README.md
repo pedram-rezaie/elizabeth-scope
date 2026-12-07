@@ -1,3 +1,4 @@
+<img width="2560" height="1369" alt="Oscilloscope 12_7_2026 12_54_59 PM" src="https://github.com/user-attachments/assets/24b5e70f-a751-461a-a8e8-5234ad10b5d6" />
 # Elizabeth scope: PC software
 
 The PC side of the Elizabeth oscilloscope, Windows only for now. It talks to the STM32F407 over native USB (vendor class, WinUSB on Windows) and gives you a GUI to set the input gain, both DACs and the ADC clock, start a capture and look at the result.
