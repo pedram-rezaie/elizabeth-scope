@@ -58,7 +58,7 @@ ADC1173, references self-biased (VRT to VRTS, VRB to VRBS). There's 47 Ω and 47
 
 ## Power
 
-Two batteries on JST XH connectors. BAT1 makes VBAT+, BAT2 makes VBAT-, and ground is the point between them. Each one has a PTC fuse and a MOSFET against reverse polarity. Both rails get the same 100 µF bulk cap. If the decoupling on a bipolar supply is uneven, it shows up as even harmonics in the signal.
+Two batteries on JST XH connectors. BAT1 makes VBAT+, BAT2 makes VBAT-, and ground is the point between them. Each one has a PTC fuse and a MOSFET against reverse polarity. Both rails get the same 100 µF bulk cap.
 
 There are two AP2112K-3.3 LDOs on VBAT+. LDO1 feeds the digital side, LDO2 the analog side, so the STM32's switching noise stays off the analog supply. The ADC runs completely from the analog LDO. Its digital supply pins get their own branch, split off through a small resistor and a lot of capacitors. A REF3030 gives the STM32 a 3.0 V VREF+.
 
@@ -79,7 +79,7 @@ JLC7628, 1.6 mm, 1 oz outside, 0.5 oz inside.
 | L1 | Signals and parts |
 | L2 | Solid ground |
 | L3 | Power, cut into four regions: analog 3.3 V, digital 3.3 V, VBAT+ and VBAT- (those two only feed the input buffer) |
-| L4 | Power electronics |
+| L4 | Power supply parts |
 
 The ground plane isn't cut anywhere. The analog/digital split is only in the placement: the ADC sits in the middle, analog parts on one side, digital on the other, and no fast digital trace runs through the analog area. Return currents follow their own traces and stay on their own side, and nothing has to detour around a slot in the plane.
 
