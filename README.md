@@ -12,7 +12,7 @@ This is the second version. The first board never worked because of footprint an
 |---|---|
 | Channels | 1 |
 | ADC | ADC1173, 8 bit, parallel output |
-| Sample rate | 16.8 MSPS. The ADC1173 is only rated for 15, but it works at 16.8 on my board |
+| Sample rate | 16.8 MSPS |
 | Bandwidth | 2 MHz |
 | Input range | ±7 V with a 10x probe (14 Vpp). Smallest signal that shows up reliably is about 0.2 Vpp |
 | Gain | 1x to 8x in integer steps |
